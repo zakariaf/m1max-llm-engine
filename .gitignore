@@ -1,0 +1,11 @@
+# Build output
+target/
+
+# Model weights and packed weight files are never committed
+weights/
+*.safetensors
+*.gguf
+*.bin
+
+# macOS
+.DS_Store
